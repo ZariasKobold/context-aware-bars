@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Context Aware Bars
+## Notes: Choose which action bars change with your form, stance, or stealth. Same spots, same keys, different abilities. Open with /cab.
+## Author: Draconic Designs
+## Version: 0.4.0
+## X-License: MIT
+## SavedVariablesPerCharacter: ContextAwareBarsCharDB
+## IconTexture: Interface\Icons\Ability_Druid_CatForm
+## Category: Action Bars
+## AddonCompartmentFunc: ContextAwareBars_OnCompartmentClick
+
+Core.lua
+Forms.lua
+Actions.lua
+Layout.lua
+Buttons.lua
+Bars.lua
+Setup.lua
